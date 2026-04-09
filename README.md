@@ -1,5 +1,7 @@
 # FlareSnip 🔥
 
+STILL A WIP!!
+
 This is an open source URL shortener, built with Next.js in TypeScript, using Cloudflare's D1 and Workers KV.
 
 ## Features
