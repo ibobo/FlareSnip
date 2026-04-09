@@ -1,0 +1,4 @@
+# GitHub OAuth App Secret (used by the Worker, not committed to git)
+# Get these from https://github.com/settings/developers
+GITHUB_CLIENT_SECRET=your_github_oauth_app_client_secret
+GITHUB_CLIENT_ID=your_github_oauth_app_client_id
